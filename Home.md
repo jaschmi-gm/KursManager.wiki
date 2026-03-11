@@ -127,7 +127,7 @@ Die App entstand aus der gleichnamigen Web-App [kurs-manager.com](https://kurs-m
 - Der App-Entwickler hat **keinen Zugriff** auf Kursteilnehmer-Daten
 - **iCloud-Sync** (Premium): end-to-end-verschlüsselt, nur über den eigenen Apple-Account
 - **Werbung** (Free): Google AdMob verarbeitet anonymisierte Gerätekennungen
-- Vollständige Datenschutzerklärung: [PRIVACY.md](./PRIVACY.md)
+- Vollständige Datenschutzerklärung: [Datenschutzerklärung](https://github.com/jaschmi-gm/KursManager/wiki/Datenschutzerkl%C3%A4rung)
 
 ---
 
